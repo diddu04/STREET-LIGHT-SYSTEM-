@@ -1,0 +1,1 @@
+An Automatic Street Light System using an LDR is a smart circuit that turns street lamps ON at dusk and OFF at dawn without human intervention. By eliminating manual switching, it prevents energy waste and ensures public lights only operate when natural visibility drops
